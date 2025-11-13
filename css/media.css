@@ -1,22 +1,38 @@
 @media screen and (max-width: 576px) {
-    .statistics .container {
-        flex-direction: column;
-    }
+  .statistics .container {
+    flex-direction: column;
+  }
 
-    .statistics .container .stat {
-        width: 100%;
-    }
+  .statistics .container .stat {
+    width: 100%;
+  }
 }
 
 @media screen and (max-width: 992px) {
-    #about .row {
-        flex-direction: column;
-        align-items: center;
-    }
+  .navbar-collapse {
+    position: absolute;
+    top: 80%;
+    right: 10%;
+  }
+
+  #about .row {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  #about .row .image {
+    width: 75%;
+  }
+
+  .buttons {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+  }
 }
 
 @media screen and (min-width: 768px) and (max-width: 992px) {
-    #services .col-md-3 {
-        width: 40% !important;
-    }
+  #services .col-md-3 {
+    width: 40% !important;
+  }
 }
