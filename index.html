@@ -1,0 +1,489 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Daniels</title>
+    <!-- fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+    <!-- font awesome -->
+    <link rel="stylesheet" href="./css/all.min.css">
+    <!-- animation -->
+    <link rel="stylesheet" href="./css/animation.css">
+    <!-- bootstrap -->
+    <link rel="stylesheet" href="./css/bootstrap.min.css">
+    <!-- Media -->
+    <link rel="stylesheet" href="./css/media.css">
+    <!-- main file -->
+    <link rel="stylesheet" href="./css/main.css">
+</head>
+<body>
+    <!-- start header -->
+    <header class="position-relative">
+        <!-- start nav -->
+        <nav class="navbar navbar-expand-lg bg-transparent p-5" id="navbar">
+  <div class="container">
+    <a class="navbar-brand fs-4 ms-4 text-white" href="#">Daniels</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNavDropdown" aria-controls="navbarNavDropdown" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse justify-content-end" id="navbarNavDropdown">
+      <ul class="navbar-nav">
+        <li class="nav-item fs-6 pe-4">
+          <a class="nav-link text-white active" aria-current="page" href="#home" >Home</a>
+        </li>
+        <li class="nav-item fs-6 pe-4">
+          <a class="nav-link text-white" href="#about" >About</a>
+        </li>
+        <li class="nav-item fs-6 pe-4">
+          <a class="nav-link text-white" href="#services" >Services</a>
+        </li>
+        <li class="nav-item fs-6 pe-4">
+          <a class="nav-link text-white" href="#portfolio" >works</a>
+        </li>
+        <li class="nav-item fs-6 pe-4">
+          <a class="nav-link text-white" href="#blog" >clients</a>
+        </li>
+        <li class="nav-item fs-6 pe-4 dropdown">
+          <a class="nav-link text-white" href="#team">
+            Team
+          </a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link text-white fs-6 pe-4" href="#contact">contact</a>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>
+    <!-- end nav -->
+        <div class="caption text-white position-absolute top-50 start-50 translate-middle d-flex flex-column gap-3 w-100 align-items-center">
+        <h5>Hello</h5>
+        <h1>
+            <span class="text-capitalize">i am</span>
+        </h1>
+        <ul class="d-flex gap-4">
+            <li class="p-2 bg-black rounded-circle"><a href="#"><i class="fab fa-facebook"></i></a></li>
+            <li class="p-2 bg-black rounded-circle"><a href="#"><i class="fab fa-twitter"></i></a></li>
+            <li class="p-2 bg-black rounded-circle"><a href="#"><i class="fab fa-linkedin"></i></a></li>
+            <li class="p-2 bg-black rounded-circle"><a href="#"><i class="fab fa-behance"></i></a></li>
+            <li class="p-2 bg-black rounded-circle"><a href="#"><i class="fab fa-youtube"></i></a></li>
+        </ul>
+    </div>
+    </header>
+    <!-- end header -->
+
+    <!-- start about -->
+    <section id="about" class="section-padding">
+        <div class="container">
+            <div class="row">
+                <div class="image col-md-5 p-3">
+                    <img src="./imgs/hero.jpg" alt="jerry daniels" class="w-75">
+                </div>
+                <div class="about-me col-md-7 p-5">
+                    <h3 class="fw-bold fs-2">About Me.</h3>
+                    <h6 class="lead fs-6 mb-4">UI / UX Designer & Web Developer</h6>
+                    <p class="mb-4">I am Jerry Daniels Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever It has survived not only five centuries, but also the leap into electronic but also the leap into electronic typesetting, remaining essentially unchanged. It was popularised in the 1960s with the release of Letraset sheets containing</p>
+                    <div class="skills">
+                        <div class="bar">
+                        <div class="skills-progress">
+                            <h6>Web Design</h6>
+                            <span data-value="95%" style="width: 95%;"></span>
+                        </div>
+                        </div>
+                        <div class="bar">
+                        <div class="skills-progress">
+                            <h6>Branding</h6>
+                            <span data-value="80%" style="width: 80%;"></span>
+                        </div>
+                        </div>
+                        <div class="bar">
+                        <div class="skills-progress">
+                            <h6>Development</h6>
+                            <span data-value="90%" style="width: 90%;"></span>
+                        </div>
+                        </div>
+                        <div class="buttons">
+                            <button id="download">Download C.V</button>
+                            <button id="contact-me">Contact Me</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- end about -->
+
+    <!-- start services -->
+    <section id="services" class="section-padding">
+        <div class="section-heading">
+            <h3>Services.</h3>
+        </div>
+        <div class="services-box">
+            <div class="container">
+            <div class="row g-4 gap-3 d-flex justify-content-evenly align-items-center">
+                <div class="col-md-3 shadow rounded text-center p-5">
+                    <i class="fas fa-laptop p-3 rounded-circle  mt-2 fs-4"></i>
+                    <h4 class="mt-2 fw-bold">Web Design</h4>
+                    <p>Lorem Ipsum is simply dummy text of the Lorem Ipsum has been the industry's standard dummy text ever</p>
+                </div>
+                <div class="col-md-3 shadow rounded text-center p-5">
+                    <i class="fas fa-bullhorn p-3 rounded-circle   fw-bold fs-4"></i>
+                    <h4 class="mt-2 fw-bold">Branding</h4>
+                    <p>Lorem Ipsum is simply dummy text of the Lorem Ipsum has been the industry's standard dummy text ever</p>
+                </div>
+                <div class="col-md-3 shadow rounded text-center p-5">
+                    <i class="fas fa-umbrella p-3 rounded-circle  mt-2 fs-4"></i>
+                    <h4 class="mt-2 fw-bold">Development</h4>
+                    <p>Lorem Ipsum is simply dummy text of the Lorem Ipsum has been the industry's standard dummy text ever</p>
+                </div>
+                <div class="col-md-3 shadow rounded text-center p-5">
+                    <i class="fas fa-diamond p-3 rounded-circle  mt-2 fs-4"></i>
+                    <h4 class="mt-2 fw-bold">Creative Design</h4>
+                    <p>Lorem Ipsum is simply dummy text of the Lorem Ipsum has been the industry's standard dummy text ever</p>
+                </div>
+                <div class="col-md-3 shadow rounded text-center p-5">
+                    <i class="fas fa-tv p-3 rounded-circle  mt-2 fs-4"></i>
+                    <h4 class="mt-2 fw-bold">Fully Responsive</h4>
+                    <p>Lorem Ipsum is simply dummy text of the Lorem Ipsum has been the industry's standard dummy text ever</p>
+                </div>
+                <div class="col-md-3 shadow rounded text-center p-5">
+                    <i class="fas fa-camera p-3 rounded-circle  mt-2 fs-4"></i>
+                    <h4 class="mt-2 fw-bold">Retina Ready</h4>
+                    <p>Lorem Ipsum is simply dummy text of the Lorem Ipsum has been the industry's standard dummy text ever</p>
+                </div>
+            </div>
+        </div>
+        </div>
+    </section>
+    <!-- end services -->
+
+    <!-- start portfolio -->
+    <section id="portfolio" class="section-padding">
+        <div class="section-heading">
+            <h3>Portfolio.</h3>
+        </div>
+        <ul class="d-flex justify-content-center align-items-center gap-3">
+            <li class="active"><a href="#" class="text-black fw-bold">All</a></li>
+            <li ><a href="#"class="text-black fw-bold">Brand</a></li>
+            <li ><a href="#"class="text-black fw-bold">Design</a></li>
+            <li ><a href="#"class="text-black fw-bold">Graphic</a></li>
+        </ul>
+        <div class="gallery">
+            <div class="container">
+            <div class="row mt-5 g-3">
+                <div class="col-md-4 col-sm-6">
+                    <div class="item-image">
+                        <img src="./imgs/portfolio/1.jpg" class="w-100" alt="usb">
+                        <div class="item-overlay">
+                            <div class="item-caption text-center">
+                                <h5 class="text-uppercase">Web design</h5>
+                                <div class="item-icons">
+                                    <i class="fas fa-link"></i>
+                                    <i class="fab fa-searchengin"></i>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4 col-sm-6">
+                    <div class="item-image">
+                        <img src="./imgs/portfolio/2.jpg" class="w-100" alt="usb">
+                        <div class="item-overlay">
+                            <div class="item-caption text-center">
+                                <h5 class="text-uppercase">Web design</h5>
+                                <div class="item-icons">
+                                    <i class="fas fa-link"></i>
+                                    <i class="fab fa-searchengin"></i>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4 col-sm-6">
+                    <div class="item-image">
+                        <img src="./imgs/portfolio/3.jpg" class="w-100" alt="usb">
+                        <div class="item-overlay">
+                            <div class="item-caption text-center">
+                                <h5 class="text-uppercase">Web design</h5>
+                                <div class="item-icons">
+                                    <i class="fas fa-link"></i>
+                                    <i class="fab fa-searchengin"></i>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4 col-sm-6">
+                    <div class="item-image">
+                        <img src="./imgs/portfolio/4.jpg" class="w-100" alt="usb">
+                        <div class="item-overlay">
+                            <div class="item-caption text-center">
+                                <h5 class="text-uppercase">Web design</h5>
+                                <div class="item-icons">
+                                    <i class="fas fa-link"></i>
+                                    <i class="fab fa-searchengin"></i>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4 col-sm-6">
+                    <div class="item-image">
+                        <img src="./imgs/portfolio/5.jpg" class="w-100" alt="usb">
+                        <div class="item-overlay">
+                            <div class="item-caption text-center">
+                                <h5 class="text-uppercase">Web design</h5>
+                                <div class="item-icons">
+                                    <i class="fas fa-link"></i>
+                                    <i class="fab fa-searchengin"></i>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4 col-sm-6">
+                    <div class="item-image">
+                        <img src="./imgs/portfolio/6.jpg" class="w-100" alt="usb">
+                        <div class="item-overlay">
+                            <div class="item-caption text-center">
+                                <h5 class="text-uppercase">Web design</h5>
+                                <div class="item-icons">
+                                    <i class="fas fa-link"></i>
+                                    <i class="fab fa-searchengin"></i>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        </div>
+    </section>
+    <!-- end portfolio -->
+
+    <!-- start testimonials -->
+    <section class="testimonials section-padding" id="blog">
+      <div class="container">
+        <div class="row">
+          <!-- section heading -->
+          <div class="section-heading">
+            <h3>Testimonials.</h3>
+          </div>
+          <div id="carouselExampleCaptions" class="carousel slide">
+  <div class="carousel-indicators">
+    <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+    <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="1" aria-label="Slide 2"></button>
+    <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="2" aria-label="Slide 3"></button>
+  </div>
+  <div class="carousel-inner">
+    <div class="carousel-item active">
+      <img src="./imgs/1_New1.jpg" class="d-block" alt="...">
+      <div class="carousel-caption d-none d-md-block">
+        <h5 class="text-black fw-bold">Alex Smith</h5>
+        <p>Some representative placeholder content for the first slide.</p>
+      </div>
+    </div>
+    <div class="carousel-item">
+      <img src="./imgs/1_New1.jpg" class="d-block " alt="...">
+      <div class="carousel-caption d-none d-md-block">
+        <h5 class="text-black fw-bold">Alex Smith</h5>
+        <p>Some representative placeholder content for the second slide.</p>
+      </div>
+    </div>
+    <div class="carousel-item">
+      <img src="./imgs/1_New1.jpg" class="d-block" alt="...">
+      <div class="carousel-caption d-none d-md-block">
+        <h5 class="text-black fw-bold">Alex Smith</h5>
+        <p>Some representative placeholder content for the third slide.</p>
+      </div>
+    </div>
+  </div>
+  <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide="prev">
+    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Previous</span>
+  </button>
+  <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide="next">
+    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Next</span>
+  </button>
+</div>
+        </section>
+
+    <!-- end testimonials -->
+    <!-- start statistics -->
+    <section class="statistics section-padding">
+        <div class="stats text-center">
+        <div class="container d-flex justify-content-around align-items-center p-5">
+          <div class="stat">
+            <i class="fas fa-users fs-1 p-4"></i>
+            <h3 class="fw-bold">850</h3>
+            <p class="text-uppercase">Happy Customers</p>
+          </div>
+          <div class="stat">
+            <i class="fas fa-thumbs-up fs-1 p-4"></i>
+            <h3 class="fw-bold">230</h3>
+            <p class="text-uppercase">Complete Projects</p>
+          </div>
+          <div class="stat">
+            <i class="fas fa-bullhorn fs-1 p-4"></i>
+            <h3 class="fw-bold">9450</h3>
+            <p class="text-uppercase">Lines Of Code</p>
+          </div>
+          <div class="stat">
+            <i class="fas fa-cloud-arrow-down fs-1 p-4"></i>
+            <h3 class="fw-bold">780</h3>
+            <p class="text-uppercase">Files Downloaded</p>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- end statistics -->
+
+    <!-- start team -->
+    <section id="team" class="section-padding">
+        <div class="section-heading">
+            <h3>Our Team.</h3>
+        </div>
+        <div class="container">
+            <div class="row">
+                <div class="col-md-4 col-sm-12 rounded mb-2">
+                    <div class="item-image">
+                        <img src="./imgs/1.jpg" class="w-100" alt="john doe">
+                        <div class="item-overlay-rotate">
+                            <div class="item-caption text-center">
+                                <div class="item-icons">
+                                    <i class="fab fa-facebook"></i>
+                                    <i class="fab fa-twitter"></i>
+                                    <i class="fab fa-pinterest"></i>
+                                    <i class="fab fa-linkedin"></i>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="item-id text-white text-center p-2">
+                        <h3>John Doe</h3>
+                        <h3 class="fw-bold text-uppercase">front-end developer</h3>
+                    </div>
+                </div>
+                <div class="col-md-4 col-sm-12 rounded mb-2">
+                    <div class="item-image">
+                        <img src="./imgs/2.jpg" class="w-100" alt="Dave Wood">
+                        <div class="item-overlay-rotate">
+                            <div class="item-caption text-center">
+                                <div class="item-icons">
+                                    <i class="fab fa-facebook"></i>
+                                    <i class="fab fa-twitter"></i>
+                                    <i class="fab fa-pinterest"></i>
+                                    <i class="fab fa-linkedin"></i>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="item-id text-white text-center p-2">
+                        <h3>Dave Wood</h3>
+                        <h3 class="fw-bold text-uppercase">back-end developer</h3>
+                    </div>
+                </div>
+                <div class="col-md-4 col-sm-12 rounded">
+                    <div class="item-image">
+                        <img src="./imgs/1.jpg" class="w-100" alt="john doe">
+                        <div class="item-overlay-rotate">
+                            <div class="item-caption text-center">
+                                <div class="item-icons">
+                                    <i class="fab fa-facebook"></i>
+                                    <i class="fab fa-twitter"></i>
+                                    <i class="fab fa-pinterest"></i>
+                                    <i class="fab fa-linkedin"></i>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="item-id text-white text-center p-2">
+                        <h3>Claire Chedd</h3>
+                        <h3 class="fw-bold text-uppercase">back-end developer</h3>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- end team -->
+
+    <!-- start contact -->
+    <section id="contact" class="section-padding">
+        <div class="section-heading">
+            <h3>Contact Us.</h3>
+        </div>
+        <div class="container">
+            <div class="row info text-center mb-50">
+              <div class="col-md-4">
+                <div class="item">
+                  <span class="icon"><i class="fa fa-location-arrow" aria-hidden="true"></i></span>
+                  <h6>Address</h6>
+                  <p>6834 Hollywood Blvd - Los Angeles CA</p>
+                </div>
+              </div>
+
+              <div class="col-md-4">
+                <div class="item">
+                  <span class="icon"><i class="fa fa-envelope" aria-hidden="true"></i></span>
+                  <h6>Email</h6>
+                  <p>Support@website.com</p>
+                </div>
+              </div>
+
+              <div class="col-md-4">
+                <div class="item">
+                  <span class="icon"><i class="fa fa-phone" aria-hidden="true"></i></span>
+                  <h6>Phone</h6>
+                  <p>+20 010 2517 8918</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        <div class="container">
+            <form class="form mt-5" id="contact-form">
+              <div class="controls">
+                <div class="row">
+                  <div class="col-md-6">
+                    <div class="form-group">
+                      <input id="form_name" type="text" name="name" placeholder="Name" required="required">
+                    </div>
+                  </div>
+
+                  <div class="col-md-6">
+                    <div class="form-group">
+                      <input id="form_email" type="email" name="email" placeholder="Email" required="required">
+                    </div>
+                  </div>
+                </div>
+                <div class="row">
+                  <div class="col-md-12">
+                    <div class="form-group">
+                      <textarea id="form_message" name="message" placeholder="Message" rows="4" required="required"></textarea>
+                    </div>
+
+                    <input type="submit" value="Submit" class="buton buton-bg disabled">
+                  </div>
+                </div>
+              </div>
+            </form>
+        </div>
+    </section>
+    <!-- end contact -->
+
+    <!-- start footer -->
+    <footer>
+      <div class="container text-center">
+        <div class="row">
+          <p>Copy Right 2018 © By Daniels All Rights Reserved</p>
+        </div>
+      </div>
+    </footer>
+    <!-- end footer -->
+    <script src="./js/bootstrap.min.js"></script>
+</body>
+</html>
