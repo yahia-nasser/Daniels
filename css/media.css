@@ -6,6 +6,29 @@
   .statistics .container .stat {
     width: 100%;
   }
+
+  .caption h1 {
+    font-size: 18px;
+  }
+
+  .caption h1 span::after {
+    font-size: 18px !important;
+  }
+
+  header {
+    max-width: 100%;
+  }
+
+  .carousel-item.active .carousel-caption {
+    display: block !important;
+    padding-bottom: 0;
+    padding-top: 0;
+    bottom: -5px;
+  }
+
+  .carousel-indicators {
+    bottom: -45px;
+  }
 }
 
 @media screen and (max-width: 992px) {
